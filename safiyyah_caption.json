@@ -1,0 +1,352 @@
+{
+ "default_topic": "heart",
+ "topics": {
+  "heart": {
+   "keywords": [],
+   "seo": "purifying the heart",
+   "tags": [
+    "#tazkiyah",
+    "#purifytheheart",
+    "#islamicreminder",
+    "#deen"
+   ],
+   "hooks": [
+    "Is your heart sound? Read this 🤍",
+    "The cure for a hard heart 🌙",
+    "Polish your heart today ✨"
+   ]
+  },
+  "dhikr": {
+   "keywords": [],
+   "seo": "the remembrance of Allah",
+   "tags": [
+    "#dhikr",
+    "#remembrance",
+    "#peaceofheart",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "The secret to a calm heart 🌙",
+    "Feeling restless? Try this 🤍"
+   ]
+  },
+  "gratitude": {
+   "keywords": [],
+   "seo": "gratitude in Islam",
+   "tags": [
+    "#gratitude",
+    "#alhamdulillah",
+    "#shukr",
+    "#muslimreminder"
+   ],
+   "hooks": [
+    "Gratitude brings more 🤍",
+    "Say Alhamdulillah for this today ✨"
+   ]
+  },
+  "repentance": {
+   "keywords": [],
+   "seo": "repentance and Allah's mercy",
+   "tags": [
+    "#tawbah",
+    "#repentance",
+    "#mercyofallah",
+    "#istighfar"
+   ],
+   "hooks": [
+    "It's never too late to return 🤍",
+    "Allah is waiting for you 🌙"
+   ]
+  },
+  "sincerity": {
+   "keywords": [],
+   "seo": "sincerity (ikhlas)",
+   "tags": [
+    "#ikhlas",
+    "#sincerity",
+    "#intention",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Who are you really doing it for? 🤍",
+    "The hidden deed that saves you 🌙"
+   ]
+  },
+  "humility": {
+   "keywords": [],
+   "seo": "humility and arrogance",
+   "tags": [
+    "#humility",
+    "#tawadu",
+    "#islamicmanners",
+    "#muslimreminder"
+   ],
+   "hooks": [
+    "The humble rise, the proud fall 🌿",
+    "A sign of arrogance most people miss 💡"
+   ]
+  },
+  "character": {
+   "keywords": [],
+   "seo": "good character (akhlaq)",
+   "tags": [
+    "#akhlaq",
+    "#goodcharacter",
+    "#sunnah",
+    "#islamicmanners"
+   ],
+   "hooks": [
+    "The heaviest deed on the scale 🤍",
+    "Character is how people feel after meeting you ✨"
+   ]
+  },
+  "tongue": {
+   "keywords": [],
+   "seo": "guarding the tongue",
+   "tags": [
+    "#guardyourtongue",
+    "#adab",
+    "#islamicmanners",
+    "#backbiting"
+   ],
+   "hooks": [
+    "Think before you type 💡",
+    "Speak good or stay silent 🤍"
+   ]
+  },
+  "envy": {
+   "keywords": [],
+   "seo": "curing envy",
+   "tags": [
+    "#envy",
+    "#hasad",
+    "#purifytheheart",
+    "#tazkiyah"
+   ],
+   "hooks": [
+    "The cure for jealousy 🌿",
+    "Envy hurts you more than them 💡"
+   ]
+  },
+  "anger": {
+   "keywords": [],
+   "seo": "controlling anger",
+   "tags": [
+    "#anger",
+    "#selfcontrol",
+    "#sunnah",
+    "#patience"
+   ],
+   "hooks": [
+    "Real strength is this 💪",
+    "What to do when you're angry 🌿"
+   ]
+  },
+  "patience": {
+   "keywords": [],
+   "seo": "patience (sabr)",
+   "tags": [
+    "#sabr",
+    "#patience",
+    "#hardtimes",
+    "#tawakkul"
+   ],
+   "hooks": [
+    "Going through a hard time? 🤍",
+    "Relief comes WITH hardship 🌙"
+   ]
+  },
+  "trust": {
+   "keywords": [],
+   "seo": "trusting Allah (tawakkul)",
+   "tags": [
+    "#tawakkul",
+    "#trustallah",
+    "#husnaldhann",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Allah is enough for you 🤍",
+    "Stop worrying about this 🌙"
+   ]
+  },
+  "selfdiscipline": {
+   "keywords": [],
+   "seo": "self-discipline and the nafs",
+   "tags": [
+    "#nafs",
+    "#selfdiscipline",
+    "#muhasabah",
+    "#tazkiyah"
+   ],
+   "hooks": [
+    "Win the battle with yourself 💪",
+    "Small steps that change the soul ✨"
+   ]
+  },
+  "ihsan": {
+   "keywords": [],
+   "seo": "ihsan, excellence in worship",
+   "tags": [
+    "#ihsan",
+    "#excellence",
+    "#worship",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "The highest level of faith ✨",
+    "Worship as if you see Him 🤍"
+   ]
+  },
+  "modesty": {
+   "keywords": [],
+   "seo": "modesty (haya)",
+   "tags": [
+    "#haya",
+    "#modesty",
+    "#islamicmanners",
+    "#muslimah"
+   ],
+   "hooks": [
+    "The character of Islam 🌿",
+    "Haya is a crown, not a weakness 🤍"
+   ]
+  },
+  "world": {
+   "keywords": [],
+   "seo": "zuhd and the life of this world",
+   "tags": [
+    "#zuhd",
+    "#dunya",
+    "#akhirah",
+    "#contentment"
+   ],
+   "hooks": [
+    "Keep the world in your hand, not your heart 🌙",
+    "True richness is this 💡"
+   ]
+  },
+  "generosity": {
+   "keywords": [],
+   "seo": "generosity and helping others",
+   "tags": [
+    "#generosity",
+    "#sadaqah",
+    "#kindness",
+    "#sunnah"
+   ],
+   "hooks": [
+    "Giving makes you richer 🤍",
+    "Ease someone's burden today ✨"
+   ]
+  },
+  "parents": {
+   "keywords": [],
+   "seo": "adab with parents",
+   "tags": [
+    "#parents",
+    "#birrulwalidayn",
+    "#adab",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Your parents deserve this 🤍",
+    "A daily dua for your parents 🌙"
+   ]
+  },
+  "honesty": {
+   "keywords": [],
+   "seo": "truthfulness",
+   "tags": [
+    "#honesty",
+    "#truthfulness",
+    "#akhlaq",
+    "#sunnah"
+   ],
+   "hooks": [
+    "Honesty is a path to Paradise ✨"
+   ]
+  },
+  "dua": {
+   "keywords": [],
+   "seo": "dua and nearness to Allah",
+   "tags": [
+    "#dua",
+    "#allahisnear",
+    "#prayer",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Allah is closer than you think 🤍"
+   ]
+  },
+  "reflection": {
+   "keywords": [],
+   "seo": "reflection (tafakkur)",
+   "tags": [
+    "#tafakkur",
+    "#reflection",
+    "#creation",
+    "#islamicreminder"
+   ],
+   "hooks": [
+    "Look up at the sky tonight 🌙"
+   ]
+  }
+ },
+ "niche_tags": [
+  "#tazkiyah",
+  "#ihsan",
+  "#islamicreminder",
+  "#ahlussunnah",
+  "#akhlaq"
+ ],
+ "kinds": {
+  "verse": {
+   "niche_tags": [
+    "#tazkiyah",
+    "#quran",
+    "#purifytheheart",
+    "#ihsan",
+    "#ahlussunnah"
+   ],
+   "seo_templates": [
+    "Tazkiyah from the Quran: what {author} teaches about {seo}, explained gently with one small step for the heart.",
+    "Purify your heart: {author} on {seo}, the Ahl al-Sunnah way, in one minute.",
+    "A Quran reminder for the soul: {author} on {seo}, with one practical step for today."
+   ],
+   "hooks": [
+    "A Quran verse for your heart 📖",
+    "Let this verse soften your heart 🤍"
+   ]
+  },
+  "hadith": {
+   "niche_tags": [
+    "#tazkiyah",
+    "#hadith",
+    "#sunnah",
+    "#akhlaq",
+    "#ahlussunnah"
+   ],
+   "seo_templates": [
+    "Prophetic character: {author} on {seo}, explained gently with one small step.",
+    "Hadith for the heart: {author} on {seo}, the Ahl al-Sunnah way, in one minute.",
+    "Sunnah manners on {seo}: a short hadith explained simply."
+   ],
+   "hooks": [
+    "A hadith to purify the heart 📖",
+    "The Prophet's ﷺ way of beautiful character 🤍"
+   ]
+  }
+ },
+ "ctas": [
+  "📌 Save this as a reminder for your heart.",
+  "💬 Share your answer below, I read every comment 🤍",
+  "📤 Send this to someone who needs it today."
+ ],
+ "follows": [
+  "Follow Safiyyah Karim to purify the heart, one reminder at a time 🌙",
+  "Follow for Tazkiyah, Ihsan & beautiful character, the Ahl al-Sunnah way 🤍",
+  "Follow for a daily reminder for your heart ✨"
+ ]
+}

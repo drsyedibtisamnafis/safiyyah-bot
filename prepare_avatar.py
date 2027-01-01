@@ -52,7 +52,7 @@ def main(src_dir="avatar_photos", prefix="", max_side=1309):
         base_options=BaseOptions(model_asset_path=str(_model("selfie_multiclass.tflite"))),
         output_category_mask=False, output_confidence_masks=True))
     faces = []
-    for k, p in enumerate(photos[:8], 1):
+    for k, p in enumerate(photos[:12], 1):
         im = Image.open(p).convert("RGB")
         sc = max_side / max(im.size)
         if sc < 1:

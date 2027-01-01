@@ -1,6 +1,6 @@
 # ---- PAUSE SWITCH: true = the bot makes and posts NOTHING (owner asked to check videos first) ----
 paused: true
-approval_video: "lips-v4"   # while paused: make one test video with this name in preview/ (not posted)
+approval_video: "lips-v5"   # while paused: make one test video with this name in preview/ (not posted)
 
 # =====================================================================
 # CONFIGURATION  (operational settings — safe to commit)
@@ -50,10 +50,13 @@ reel:
     human_motion: true         # v9: moves like a real speaker (brows/nods on stressed words, breath before phrases, glances, blinks at pauses)
     engine: "musetalk"         # musetalk = real AI lip-sync (slow on GitHub, ~15-30 min) | simple = quick photo warp
     lip_match: false           # v2 fix: MuseTalk lips are used as-is (the old reshaping made a hazy, hanging smear)
-    lip_width: true            # v3 fix: the AI mouth is made as wide as her real mouth
-    lip_width_max: 1.12         # v4 fix: owner said the mouth looked WIDER than her real mouth while talking - only a small widening now
+    lip_width: false           # v5: no widening (owner: mouth must never look wider than her real mouth)
     lip_thick: 1.0            # v4: natural lip thickness (no extra fullness)
-    ai_detail: 0.5             # puts her real skin texture back around the AI mouth (0 = off)
+    ai_detail: 0.0             # v5: like Zoya - no extra sharpening on the AI lips
+    lip_cap: true              # v5: AI mouth never wider than her real closed mouth
+    lip_cap_width: 1.0
+    lip_tone: 1.0              # v5: AI lips get the colour of her real lips
+    talk_smile: 0.0            # v5: no smile pull on the mouth corners while talking
     lip_match_strength: 0.85   # 0 = off, 1 = exactly her photo's lip thickness
     ai_frame_step: 1           # every frame gets real AI lips (no blended in-between mouths = exact lip-sync)
     ai_fill: false             # not needed: every frame is already drawn by the AI

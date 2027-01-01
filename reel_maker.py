@@ -141,7 +141,7 @@ def _watermark_layer(cfg):
             print(f"   [watermark] using bundled logo ({e})")
 
     style = str(wm.get("style", "pill")).lower()      # pill | stacked | glass | gold
-    GOLD = (236, 194, 92)
+    GOLD = tuple(int(v) for v in wm.get("accent_rgb", [236, 194, 92]))   # outline / ring / tagline colour
     ring_rgb = GOLD if style in ("stacked", "glass", "gold") else (255, 255, 255)
     tagline = str(wm.get("tagline", "") or "").strip()
     tfont = _font(int(wm.get("tagline_size", 30)))
@@ -198,6 +198,8 @@ def _watermark_layer(cfg):
         x = (W - pill_w) // 2 if "center" in pos else (W - margin_x - pill_w if "right" in pos else margin_x)
         y = top_y if "top" in pos else H - top_y - pill_h
         fill = {"glass": (255, 255, 255, 205), "gold": (10, 10, 10, 150)}.get(style, (0, 0, 0, 95))
+        if wm.get("fill_rgba"):                      # own pill colour (e.g. dark maroon / purple)
+            fill = tuple(int(v) for v in wm["fill_rgba"])
         d.rounded_rectangle((x, y, x + pill_w, y + pill_h), radius=pill_h // 2, fill=fill,
                             outline=(GOLD + (255,)) if style == "gold" else None, width=3 if style == "gold" else 0)
         cx = x + pad
@@ -697,9 +699,9 @@ def make_reel(quote, author, background, output, cfg=None, talk=None, author_spo
         asz = int(acfg.get("size", 260))
         ax = (W - asz) // 2
         ay = int(acfg.get("top_y", 1250))
-        if acfg.get("badge", "circle") in ("card", "arch"):   # podcast card / arch window, centred
-            ax = (W - int(acfg.get("card_size", [960, 760])[0])) // 2
-            if acfg.get("badge") == "arch":                     # the soft glow sits around the arch
+        if acfg.get("badge", "circle") in ("card", "arch", "hexagon", "diamond", "crescent"):   # card / shaped window, centred
+            ax = (W - int(acfg.get("card_size", [960, 760])[0])) // 2 + int(acfg.get("card_x_offset", 0))
+            if acfg.get("badge") in ("arch", "hexagon", "diamond", "crescent"):   # the soft glow sits around the window
                 g = int(acfg.get("arch_glow", 22))
                 ax, ay = ax - g, ay - g
         if avatar_seq and acfg.get("badge", "circle") == "cutout":

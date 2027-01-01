@@ -189,7 +189,7 @@ def _quote_of(caption):
 
 def _clean(text):
     t = (text or "").strip().strip('"').strip("“”").strip()
-    t = re.sub(r"^(zoya( fatima)?|ahmed( aziz)?|ayesha( noor)?|maryam( siddiqui)?|ruqayyah( ahmed)?|safiyyah( karim)?|reply)\s*:\s*", "", t, flags=re.I)
+    t = re.sub(r"^(zoya( fatima)?|ahmed( aziz)?|ayesha( noor)?|maryam( siddiqui)?|ruqayyah( ahmed)?|safiyyah( karim)?|sumayya( hassan)?|hafsa( abdullah)?|khadijah( rahman)?|reply)\s*:\s*", "", t, flags=re.I)
     t = re.sub(r"https?://\S+|www\.\S+", "", t)
     t = re.sub(r"#\w+", "", t)
     t = re.sub(r"@\w+", "", t)

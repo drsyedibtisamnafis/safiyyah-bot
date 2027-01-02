@@ -1,8 +1,23 @@
 {
-  "posted": [],
-  "used_bg": [],
-  "last_bg": "",
+  "posted": [
+    "1b0527a5866496dd"
+  ],
+  "used_bg": [
+    "mixkit:100416"
+  ],
+  "last_bg": "mixkit:100416",
   "approval_made": "lips-v7",
-  "last_post_at": "2027-01-01T23:59:36+00:00",
-  "replied": []
+  "last_post_at": "2027-01-02T13:00:42+00:00",
+  "replied": [],
+  "last_run": {
+    "at": "2027-01-02T13:00:00+00:00",
+    "facebook": "ok",
+    "instagram": "ok"
+  },
+  "last_kind": "hadith",
+  "last_story": {
+    "at": "2027-01-02T13:00:42+00:00",
+    "facebook": "ok",
+    "instagram": "ok"
+  }
 }
